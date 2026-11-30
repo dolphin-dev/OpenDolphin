@@ -113,7 +113,7 @@ public class NLaboTestImporter extends AbstractMainComponent implements Property
             JLabel msg1 = new JLabel(m1);
             JLabel msg2 = new JLabel(m2);
             final JCheckBox cb = new JCheckBox(m3);
-            cb.setFont(new Font("Dialog", Font.PLAIN, 10));
+            cb.setFont(new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, 10));
             cb.addActionListener((ActionEvent e) -> {
                 Project.setBoolean("showReceiptMessage", !cb.isSelected());
             });

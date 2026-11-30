@@ -523,6 +523,15 @@ public final class ClientContextStub {
                 if (bundle.getString("okButtonText.mac")!=null) {
                     UIManager.put("OptionPane.okButtonText", bundle.getString("okButtonText.mac"));
                 }
+                // 既定フォントをヒラギノへ差し替える（一部の数字・記号が描画されない JDK 対策）
+                String baseFont = GUIFactory.getBaseFontName();
+                for (Object key : java.util.Collections.list(UIManager.getDefaults().keys())) {
+                    Object value = UIManager.get(key);
+                    if (value instanceof javax.swing.plaf.FontUIResource) {
+                        Font f = (Font) value;
+                        UIManager.put(key, new javax.swing.plaf.FontUIResource(baseFont, f.getStyle(), f.getSize()));
+                    }
+                }
             }
             // LAF
             else if (isWin() || isLinux()) {

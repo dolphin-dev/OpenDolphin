@@ -61,8 +61,8 @@ public final class SimpleCalendarPanel extends JPanel implements DragGestureList
     private Color birthdayColor = ClientContext.getColor("color.BIRTHDAY_BACK");
     
     // Font
-    private Font outOfMonthFont = new Font("Dialog", Font.PLAIN, ClientContext.getInt("calendar.font.size.outOfMonth"));
-    private Font inMonthFont = new Font("Dialog", Font.PLAIN, ClientContext.getInt("calendar.font.size"));
+    private Font outOfMonthFont = new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, ClientContext.getInt("calendar.font.size.outOfMonth"));
+    private Font inMonthFont = new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, ClientContext.getInt("calendar.font.size"));
     
     // DnD
     private DragSource dragSource;

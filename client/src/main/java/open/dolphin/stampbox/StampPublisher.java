@@ -133,7 +133,7 @@ public class StampPublisher {
         // GUIコンポーネントを生成する
         infoLable = new JLabel(ClientContext.getImageIconArias("icon_info_small"));       
         instLabel = new JLabel("");
-        instLabel.setFont(new Font("Dialog", Font.PLAIN, 10));
+        instLabel.setFont(new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, 10));
         publishedDate = new JLabel("");
         
         stampBoxName = GUIFactory.createTextField(15, null, null, null);

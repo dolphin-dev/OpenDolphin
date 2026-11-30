@@ -40,7 +40,7 @@ public class CalendarCardPanel extends JPanel  {
     
     private static final int TITLE_ALIGN = SwingConstants.CENTER;
     private static final int TITLE_FONT_SIZE = 14;
-    private static final Font TITLE_FONT = new Font("Dialog", Font.PLAIN, TITLE_FONT_SIZE);
+    private static final Font TITLE_FONT = new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, TITLE_FONT_SIZE);
     
     private final JLabel titleLable;
     private final Color titleFore = ClientContext.getColor("color.calendar.title.fore");
