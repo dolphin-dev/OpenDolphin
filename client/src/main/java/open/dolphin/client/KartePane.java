@@ -1004,7 +1004,7 @@ public class KartePane implements DocumentListener, MouseListener,
         
         String suppress = bundle.getString("suppress.imageSize.message");
         final JCheckBox cb = new JCheckBox(suppress);
-        cb.setFont(new Font("Dialog", Font.PLAIN, 10));
+        cb.setFont(new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, 10));
         cb.addActionListener((ActionEvent e) -> {
             Project.setBoolean("showImageSizeMessage", !cb.isSelected());
         });

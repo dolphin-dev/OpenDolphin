@@ -39,7 +39,7 @@ public class SchemaEditorProperties {
     private static final String PN_CANVAS_VIEW_RECT = "canvasViewRect";
     private static final String PN_TOOL_VIEW_RECT = "toolViewRect";
 
-    private static final String DEFAULT_FONT_NAME = "Dialog";
+    private static final String DEFAULT_FONT_NAME = open.dolphin.client.GUIFactory.getBaseFontName();
 
     // 描画に使われる変数
     // プロパティーファイルに load/save する変数

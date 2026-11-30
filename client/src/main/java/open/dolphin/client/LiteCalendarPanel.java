@@ -32,9 +32,9 @@ public final class LiteCalendarPanel extends JPanel implements PropertyChangeLis
     // 表示のデフォルト設定
     private static final int TITLE_ALIGN = SwingConstants.CENTER;
     private static final int TITLE_FONT_SIZE = 14;
-    private static final Font TITLE_FONT = new Font("Dialog", Font.PLAIN, TITLE_FONT_SIZE);
-    private static final Font CALENDAR_FONT = new Font("Dialog", Font.PLAIN, ClientContext.getInt("calendar.font.size"));
-    private static final Font OUTOF_MONTH_FONT = new Font("Dialog", Font.PLAIN, ClientContext.getInt("calendar.font.size.outOfMonth"));
+    private static final Font TITLE_FONT = new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, TITLE_FONT_SIZE);
+    private static final Font CALENDAR_FONT = new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, ClientContext.getInt("calendar.font.size"));
+    private static final Font OUTOF_MONTH_FONT = new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, ClientContext.getInt("calendar.font.size.outOfMonth"));
     
     // カレンダテーブル
     private int relativeMonth;

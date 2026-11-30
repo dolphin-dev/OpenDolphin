@@ -25,8 +25,17 @@ public class GUIFactory {
     
     private static final Color dropOkColor = new Color(0, 12, 156);
     
+    /**
+     * 画面表示に使う基本フォント名を返す。
+     * macOS では論理フォント(Dialog/SansSerif)や Lucida Grande で一部の数字・記号が
+     * 描画されない JDK があるため、欧文グリフも持つヒラギノを使う。
+     */
+    public static String getBaseFontName() {
+        return ClientContext.isMac() ? "Hiragino Sans" : "Dialog";
+    }
+
     public static Font createSmallFont() {
-        return new Font("Dialog", Font.PLAIN, 10);
+        return new Font(getBaseFontName(), Font.PLAIN, 10);
     }
     
     public static JButton createOkButton() {

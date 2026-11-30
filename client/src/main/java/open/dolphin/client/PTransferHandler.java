@@ -418,7 +418,7 @@ public class PTransferHandler extends TransferHandler implements IKarteTransferH
             JLabel msg3 = new JLabel(dicease);
 //s.oh$
             final JCheckBox cb = new JCheckBox(cbText);
-            cb.setFont(new Font("Dialog", Font.PLAIN, 10));
+            cb.setFont(new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, 10));
             cb.addActionListener((ActionEvent e) -> {
                 Project.setBoolean("show.diagnosis.added.message", !cb.isSelected());
             });

@@ -33,7 +33,7 @@ public class KarteViewer extends AbstractChartDocument implements Comparable {
     private static final int TIMESTAMP_FONT_SIZE = 14;
     
     // タイムスタンプフォント
-    private static final Font TIMESTAMP_FONT = new Font("Dialog", Font.PLAIN, TIMESTAMP_FONT_SIZE);
+    private static final Font TIMESTAMP_FONT = new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, TIMESTAMP_FONT_SIZE);
 //s.oh^ 不具合修正
     private static final Font TIMESTAMP_MSFONT = new Font(java.util.ResourceBundle.getBundle("open/dolphin/client/resources/KarteViewer").getString("MS UI GOTHIC"), Font.PLAIN, TIMESTAMP_FONT_SIZE);
 //s.oh$

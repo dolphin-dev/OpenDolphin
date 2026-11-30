@@ -52,7 +52,7 @@ public class KarteEditor extends AbstractChartDocument implements IInfoModel, NC
     // TimeStamp のカラー
     //private static final Color TIMESTAMP_FORE = new Color(0,51,153);
     private static final int TIMESTAMP_FONT_SIZE = 14;
-    private static final Font TIMESTAMP_FONT = new Font("Dialog", Font.PLAIN, TIMESTAMP_FONT_SIZE);
+    private static final Font TIMESTAMP_FONT = new Font(open.dolphin.client.GUIFactory.getBaseFontName(), Font.PLAIN, TIMESTAMP_FONT_SIZE);
 //s.oh^ 不具合修正
     private static final Font TIMESTAMP_MSFONT = new Font(java.util.ResourceBundle.getBundle("open/dolphin/client/resources/KarteEditor").getString("MS UI GOTHIC"), Font.PLAIN, TIMESTAMP_FONT_SIZE);
 //s.oh$

@@ -27,7 +27,7 @@ public class SchemaEditorImpl implements SchemaEditor {
     private static final Color DEFAULT_FILL_COLOR = Color.RED;
     private static final float DEFAULT_ALPHA = 0.5f;
     private static final int DEFAULT_TEXT_SIZE = 24;
-    private static final String DEFAULT_FONT_NAME = "Dialog";
+    private static final String DEFAULT_FONT_NAME = open.dolphin.client.GUIFactory.getBaseFontName();
     private static final String TITLE = java.util.ResourceBundle.getBundle("open/dolphin/impl/schema/resources/SchemaEditorImpl").getString("title.schemaEditor");
     private static final String DEFAULT_ROLE = java.util.ResourceBundle.getBundle("open/dolphin/impl/schema/resources/SchemaEditorImpl").getString("defaultRole.refFig");
     private static final String DEFAULT_TITLE = java.util.ResourceBundle.getBundle("open/dolphin/impl/schema/resources/SchemaEditorImpl").getString("defaultTitle.refImage");
